@@ -38,22 +38,22 @@ brainnetome_sub()
 #> Type: subcortical
 #> Regions: 36
 #> Hemispheres: NA
-#> Views: axial_1, axial_2, axial_3, axial_4, coronal_1, coronal_2, coronal_3
+#> Views: axial_2, coronal_1
 #> Palette: ✔
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (meshes)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>    hemi      region       label
-#> 1  <NA> region 0211 region_0211
-#> 2  <NA> region 0212 region_0212
-#> 3  <NA> region 0213 region_0213
-#> 4  <NA> region 0214 region_0214
-#> 5  <NA> region 0215 region_0215
-#> 6  <NA> region 0216 region_0216
-#> 7  <NA> region 0217 region_0217
-#> 8  <NA> region 0218 region_0218
-#> 9  <NA> region 0219 region_0219
-#> 10 <NA> region 0220 region_0220
+#>    hemi      region       label     display
+#> 1  <NA> region 0211 region_0211 region_0211
+#> 2  <NA> region 0212 region_0212 region_0212
+#> 3  <NA> region 0213 region_0213 region_0213
+#> 4  <NA> region 0214 region_0214 region_0214
+#> 5  <NA> region 0215 region_0215 region_0215
+#> 6  <NA> region 0216 region_0216 region_0216
+#> 7  <NA> region 0217 region_0217 region_0217
+#> 8  <NA> region 0218 region_0218 region_0218
+#> 9  <NA> region 0219 region_0219 region_0219
+#> 10 <NA> region 0220 region_0220 region_0220
 #> ... with 26 more rows
 if (FALSE) plot(brainnetome_sub()) # \dontrun{}
 ```

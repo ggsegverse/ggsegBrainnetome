@@ -36,24 +36,24 @@ brainnetome()
 #> 
 #> ── brainnetome ggseg atlas ─────────────────────────────────────────────────────
 #> Type: cortical
-#> Regions: 210
+#> Regions: 105
 #> Hemispheres: left, right
-#> Views: inferior, lateral, superior, medial
+#> Views: inferior, lateral, medial, superior
 #> Palette: ✔
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>    hemi   region       label
-#> 1  left    A8m_L    lh_A8m_L
-#> 2  left   A8dl_L   lh_A8dl_L
-#> 3  left    A9l_L    lh_A9l_L
-#> 4  left   A6dl_L   lh_A6dl_L
-#> 5  left    A6m_L    lh_A6m_L
-#> 6  left    A9m_L    lh_A9m_L
-#> 7  left   A10m_L   lh_A10m_L
-#> 8  left A9/46d_L lh_A9-46d_L
-#> 9  left    IFJ_L    lh_IFJ_L
-#> 10 left    A46_L    lh_A46_L
+#>    hemi region       label display
+#> 1  left    a8m    lh_A8m_L     A8m
+#> 2  left   a8dl   lh_A8dl_L    A8dl
+#> 3  left    a9l    lh_A9l_L     A9l
+#> 4  left   a6dl   lh_A6dl_L    A6dl
+#> 5  left    a6m    lh_A6m_L     A6m
+#> 6  left    a9m    lh_A9m_L     A9m
+#> 7  left   a10m   lh_A10m_L    A10m
+#> 8  left a9 46d lh_A9-46d_L  A9-46d
+#> 9  left    ifj    lh_IFJ_L     IFJ
+#> 10 left    a46    lh_A46_L     A46
 #> ... with 200 more rows
 if (FALSE) plot(brainnetome()) # \dontrun{}
 ```

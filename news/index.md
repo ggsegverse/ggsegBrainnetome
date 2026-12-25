@@ -1,5 +1,13 @@
 # Changelog
 
+## ggsegBrainnetome 3.0.0
+
+- `brainnetome` and `brainnetome_sub` are rebuilt with the current
+  ggseg.extra pipeline as S7 `ggseg_atlas` objects. The label sets are
+  unchanged; `region` now follows the label/region/display contract and
+  `display` keeps the source spelling. Requires ggseg.formats \>=
+  0.0.4.9073.
+
 ## ggsegBrainnetome 2.0.6
 
 - The subcortical atlas now renders on a **grey-brain anatomical

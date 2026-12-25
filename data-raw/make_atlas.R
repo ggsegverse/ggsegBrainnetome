@@ -24,7 +24,6 @@ brainnetome <- create_cortical_from_annotation(
   input_annot = annot_files,
   atlas_name = "brainnetome",
   output_dir = "data-raw",
-  tolerance = 0,
   skip_existing = TRUE,
   cleanup = FALSE
 ) |>

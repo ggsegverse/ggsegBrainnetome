@@ -1,6 +1,6 @@
 Package: ggsegBrainnetome
 Title: Brainnetome Atlas for the 'ggsegverse' Ecosystem
-Version: 2.0.6
+Version: 2.0.7
 Authors@R: c(
     person(
         given = "Athanasia Mo",
@@ -20,7 +20,7 @@ Encoding: UTF-8
 Depends:
     R (>= 3.5)
 Imports:
-    ggseg.formats
+    ggseg.formats (>= 0.0.4.9073)
 Suggests:
     ggseg,
     ggseg3d,

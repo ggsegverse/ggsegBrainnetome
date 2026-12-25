@@ -85,8 +85,10 @@ brainnetome_sub <- bn_raw |>
   # ribbon arrives filled in and reads as a blob. Punch it out, then drop the
   # structures this atlas does not want behind its parcels. The punch comes
   # first: remove the white matter and there is nothing left to subtract.
-# Only the cerebral white matter goes; the cerebellar white matter stays, or
-# the cerebellum thins to a sliver instead of reading as a solid structure.
+  #
+  # The posterior fossa goes too. This atlas parcels nothing there, so the
+  # cerebellum and brainstem are a grey blob under the ribbon that orients
+  # nobody; the ribbon does that job on its own.
   ggseg.formats::atlas_region_op(
     x = "Cerebral-Cortex$",
     y = "Cerebral-White-Matter$",
@@ -95,8 +97,17 @@ brainnetome_sub <- bn_raw |>
   ) |>
   ggseg.formats::atlas_region_remove(
     paste(
-      "Cerebral-Cortex$", "Cerebral-White-Matter", "WM-hypointensities",
-      "-Ventricle", "-Vent$", "CSF", "choroid-plexus", "vessel", "CC_",
+      "Cerebral-Cortex$",
+      "Cerebral-White-Matter",
+      "WM-hypointensities",
+      "-Ventricle",
+      "-Vent$",
+      "CSF",
+      "choroid-plexus",
+      "vessel",
+      "CC_",
+      "Cerebellum",
+      "Brain-Stem",
       sep = "|"
     ),
     match_on = "label"
@@ -105,9 +116,20 @@ brainnetome_sub <- bn_raw |>
   atlas_dilate(0.6, exclude = ggseg.formats::context()) |>
   atlas_smooth(smoothness = 0.4, exclude = ggseg.formats::context()) |>
   atlas_smooth(smoothness = 1, labels = ggseg.formats::context()) |>
-  atlas_simplify(keep = 0.15)
+  atlas_simplify(keep = 0.15) |>
+  # Two slabs of the seven draw all 36 parcels between them, one of each
+  # plane. The other five repeated what these already show.
+  atlas_view_keep(c("axial_2", "coronal_1"))
 
-cli::cli_alert_success("brainnetome_sub: {nrow(brainnetome_sub$core)} regions")
+undrawn <- ggseg.formats::atlas_undrawn(brainnetome_sub)
+if (length(undrawn)) {
+  cli::cli_abort(c(
+    "The kept slabs no longer draw every parcel.",
+    "x" = "Undrawn: {.val {undrawn}}"
+  ))
+}
+
+cli::cli_alert_success("brainnetome_sub: {length(atlas_labels(brainnetome_sub))} regions")
 print(brainnetome_sub)
 
 # ── Save alongside the cortical atlas ────────────────────────────────────

@@ -1,4 +1,4 @@
-# ggsegBrainnetome 2.0.7
+# ggsegBrainnetome 3.0.0
 
 - `brainnetome` and `brainnetome_sub` are rebuilt with the current ggseg.extra
   pipeline as S7 `ggseg_atlas` objects. The label sets are unchanged; `region`

@@ -129,7 +129,9 @@ if (length(undrawn)) {
   ))
 }
 
-cli::cli_alert_success("brainnetome_sub: {length(atlas_labels(brainnetome_sub))} regions")
+cli::cli_alert_success(
+  "brainnetome_sub: {length(atlas_labels(brainnetome_sub))} regions"
+)
 print(brainnetome_sub)
 
 # ── Save alongside the cortical atlas ────────────────────────────────────

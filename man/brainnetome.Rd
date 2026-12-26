@@ -11,7 +11,7 @@ A \link[ggseg.formats:ggseg_atlas]{ggseg.formats::ggseg_atlas} object (cortical)
 }
 \description{
 Brain atlas for the Brainnetome cortical parcellation with 105 regions
-per hemisphere. Contains 2D polygon geometry for \code{\link[ggseg:ggbrain]{ggseg::geom_brain()}}.
+per hemisphere. Contains 2D polygon geometry for \code{\link[ggseg:geom_brain]{ggseg::geom_brain()}}.
 }
 \examples{
 brainnetome()
@@ -25,8 +25,8 @@ Architecture. \emph{Cerebral Cortex}, 26(8):3508-3526.
 \doi{10.1093/cercor/bhw157}
 }
 \seealso{
-Other ggseg_atlases: 
-\code{\link{brainnetome_sub}()}
+Other ggseg_atlases:
+\code{\link[=brainnetome_sub]{brainnetome_sub()}}
 }
 \concept{cortical_atlases}
 \concept{ggseg_atlases}

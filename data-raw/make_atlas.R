@@ -36,7 +36,9 @@ plot(brainnetome)
 
 sysdata_env <- new.env(parent = emptyenv())
 sysdata_path <- here::here("R", "sysdata.rda")
-if (file.exists(sysdata_path)) load(sysdata_path, envir = sysdata_env)
+if (file.exists(sysdata_path)) {
+  load(sysdata_path, envir = sysdata_env)
+}
 sysdata_env$.brainnetome <- .brainnetome
 save(
   list = ls(sysdata_env, all.names = TRUE),

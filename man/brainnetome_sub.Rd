@@ -26,8 +26,8 @@ Architecture. \emph{Cerebral Cortex}, 26(8):3508-3526.
 \doi{10.1093/cercor/bhw157}
 }
 \seealso{
-Other ggseg_atlases: 
-\code{\link{brainnetome}()}
+Other ggseg_atlases:
+\code{\link[=brainnetome]{brainnetome()}}
 }
 \concept{ggseg_atlases}
 \concept{subcortical_atlases}

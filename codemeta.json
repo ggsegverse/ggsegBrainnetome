@@ -7,13 +7,13 @@
   "codeRepository": "https://github.com/ggsegverse/ggsegBrainnetome",
   "issueTracker": "https://github.com/ggsegverse/ggsegBrainnetome/issues",
   "license": "https://spdx.org/licenses/MIT",
-  "version": "2.0.3",
+  "version": "3.0.0",
   "programmingLanguage": {
     "@type": "ComputerLanguage",
     "name": "R",
     "url": "https://r-project.org"
   },
-  "runtimePlatform": "R version 4.5.2 (2025-10-31)",
+  "runtimePlatform": "R version 4.6.2 (2026-10-29)",
   "author": [
     {
       "@type": "Person",
@@ -37,25 +37,27 @@
       "@type": "SoftwareApplication",
       "identifier": "ggseg",
       "name": "ggseg",
+      "version": ">= 2.2.1.9042",
       "provider": {
         "@id": "https://cran.r-project.org",
         "@type": "Organization",
         "name": "Comprehensive R Archive Network (CRAN)",
         "url": "https://cran.r-project.org"
       },
-      "sameAs": "https://CRAN.R-project.org/package=ggseg"
+      "sameAs": "https://github.com/ggsegverse/ggseg"
     },
     {
       "@type": "SoftwareApplication",
       "identifier": "ggseg3d",
       "name": "ggseg3d",
+      "version": ">= 2.1.2.9038",
       "provider": {
         "@id": "https://cran.r-project.org",
         "@type": "Organization",
         "name": "Comprehensive R Archive Network (CRAN)",
         "url": "https://cran.r-project.org"
       },
-      "sameAs": "https://CRAN.R-project.org/package=ggseg3d"
+      "sameAs": "https://github.com/ggsegverse/ggseg3d"
     },
     {
       "@type": "SoftwareApplication",
@@ -130,15 +132,19 @@
       "@type": "SoftwareApplication",
       "identifier": "ggseg.formats",
       "name": "ggseg.formats",
+      "version": ">= 0.0.4.9073",
       "provider": {
         "@id": "https://cran.r-project.org",
         "@type": "Organization",
         "name": "Comprehensive R Archive Network (CRAN)",
         "url": "https://cran.r-project.org"
       },
-      "sameAs": "https://CRAN.R-project.org/package=ggseg.formats"
+      "sameAs": "https://github.com/ggsegverse/ggseg.formats"
     },
     "SystemRequirements": null
   },
-  "fileSize": "NAKB"
+  "fileSize": "4939.296KB",
+  "releaseNotes": "https://github.com/ggsegverse/ggsegBrainnetome/blob/main/NEWS.md",
+  "readme": "https://github.com/ggsegverse/ggsegBrainnetome/blob/main/README.md",
+  "contIntegration": "https://github.com/ggsegverse/ggsegBrainnetome/actions/workflows/R-CMD-check.yaml"
 }

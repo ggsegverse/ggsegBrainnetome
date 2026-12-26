@@ -60,6 +60,7 @@ pak::pak("ggsegverse/ggsegBrainnetome")
 #| label: brainnetome
 #| fig-height: 7
 library(ggseg)
+library(ggseg.formats)
 library(ggsegBrainnetome)
 
 plot(brainnetome())

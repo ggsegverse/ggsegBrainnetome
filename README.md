@@ -7,7 +7,7 @@
 <!-- badges: start -->
 
 [![R-CMD-check](https://github.com/ggsegverse/ggsegBrainnetome/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ggsegverse/ggsegBrainnetome/actions/workflows/R-CMD-check.yaml)
-[![r-universe](https://ggseg.r-universe.dev/badges/ggsegBrainnetome.png)](https://ggseg.r-universe.dev/ggsegBrainnetome)
+[![r-universe](https://ggsegverse.r-universe.dev/badges/ggsegBrainnetome.png)](https://ggsegverse.r-universe.dev/ggsegBrainnetome)
 <!-- badges: end -->
 
 This package contains the [Brainnetome](https://atlas.brainnetome.org/)
@@ -21,11 +21,11 @@ Brainnetome Atlas: A New Brain Atlas Based on Connectional Architecture.
 ## Installation
 
 We recommend installing the ggseg-atlases through the ggseg
-[r-universe](https://ggseg.r-universe.dev/ui#builds):
+[r-universe](https://ggsegverse.r-universe.dev/#builds):
 
 ``` r
 options(repos = c(
-  ggseg = "https://ggseg.r-universe.dev",
+  ggsegverse = "https://ggsegverse.r-universe.dev",
   CRAN = "https://cloud.r-project.org"
 ))
 

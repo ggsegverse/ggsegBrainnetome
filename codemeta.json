@@ -4,6 +4,7 @@
   "identifier": "ggsegBrainnetome",
   "description": "Brainnetome atlas for the 'ggseg' ecosystem. Provides cortical and subcortical 'ggseg_atlas' objects with 2D polygon geometry and 3D vertex indices for use with 'ggseg' and 'ggseg3d'.",
   "name": "ggsegBrainnetome: Brainnetome Atlas for the 'ggsegverse' Ecosystem",
+  "relatedLink": "https://ggsegverse.github.io/ggsegBrainnetome/",
   "codeRepository": "https://github.com/ggsegverse/ggsegBrainnetome",
   "issueTracker": "https://github.com/ggsegverse/ggsegBrainnetome/issues",
   "license": "https://spdx.org/licenses/MIT",
@@ -143,7 +144,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "4939.296KB",
+  "fileSize": "5443.764KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegBrainnetome/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegBrainnetome/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegBrainnetome/actions/workflows/R-CMD-check.yaml"

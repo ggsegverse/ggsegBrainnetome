@@ -36,6 +36,7 @@ pak::pak("ggsegverse/ggsegBrainnetome")
 ``` r
 
 library(ggseg)
+library(ggseg.formats)
 library(ggsegBrainnetome)
 
 plot(brainnetome())

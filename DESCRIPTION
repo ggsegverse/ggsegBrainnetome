@@ -33,7 +33,7 @@ Remotes:
     ggsegverse/ggseg,
     ggsegverse/ggseg.formats,
     ggsegverse/ggseg3d
-URL: https://github.com/ggsegverse/ggsegBrainnetome
+URL: https://ggsegverse.github.io/ggsegBrainnetome/, https://github.com/ggsegverse/ggsegBrainnetome
 BugReports: https://github.com/ggsegverse/ggsegBrainnetome/issues
 Roxygen: list(markdown = TRUE)
 Config/testthat/edition: 3

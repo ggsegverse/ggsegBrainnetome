@@ -1,3 +1,7 @@
+# ggsegBrainnetome 3.0.1
+
+- The package describes itself as part of the ggsegverse
+
 # ggsegBrainnetome 3.0.0
 
 - `brainnetome` and `brainnetome_sub` are rebuilt with the current ggseg.extra

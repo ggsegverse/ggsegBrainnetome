@@ -1,6 +1,6 @@
 Package: ggsegBrainnetome
 Title: Brainnetome Atlas for the 'ggsegverse' Ecosystem
-Version: 3.0.0
+Version: 3.0.1
 Authors@R: c(
     person(
         given = "Athanasia Mo",
@@ -12,7 +12,7 @@ Authors@R: c(
             github = "drmowinckels"
         )
     ))
-Description: Brainnetome atlas for the 'ggseg' ecosystem. Provides cortical
+Description: Brainnetome atlas for the 'ggsegverse' ecosystem. Provides cortical
     and subcortical 'ggseg_atlas' objects with 2D polygon geometry and 3D
     vertex indices for use with 'ggseg' and 'ggseg3d'.
 License: MIT + file LICENSE

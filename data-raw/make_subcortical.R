@@ -52,12 +52,12 @@ parcel_lut <- data.frame(
 cli::cli_h1("Embedding Brainnetome subcortical parcels in fsaverage5 aseg")
 merged <- prepare_subcortical_mni152(
   input_volume = vol_file,
-  labels = bn_labels,
+  idx = bn_labels,
   lut = parcel_lut
 )
 
 # ── Build the atlas: bbox-framed slabs + parcel dilation ─────────────────
-subcort_slabs <- subcortical_slabs(
+subcort_slabs <- subcortical_views(
   merged$volume,
   labels = bn_labels,
   coronal = 3,
@@ -69,7 +69,7 @@ bn_raw <- create_subcortical_from_volume(
   input_volume = merged,
   atlas_name = "brainnetome_sub",
   output_dir = data_raw,
-  slabs = subcort_slabs,
+  views = subcort_slabs,
   skip_existing = TRUE,
   cleanup = FALSE
 )
@@ -115,7 +115,7 @@ brainnetome_sub <- bn_raw |>
   atlas_view_gather() |>
   atlas_dilate(0.6, exclude = ggseg.formats::context()) |>
   atlas_smooth(smoothness = 0.4, exclude = ggseg.formats::context()) |>
-  atlas_smooth(smoothness = 1, labels = ggseg.formats::context()) |>
+  atlas_smooth(smoothness = 1, pattern = ggseg.formats::context()) |>
   atlas_simplify(keep = 0.15) |>
   # Two slabs of the seven draw all 36 parcels between them, one of each
   # plane. The other five repeated what these already show.

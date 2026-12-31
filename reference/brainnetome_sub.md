@@ -43,17 +43,17 @@ brainnetome_sub()
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (meshes)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>    hemi      region       label     display
-#> 1  <NA> region 0211 region_0211 region_0211
-#> 2  <NA> region 0212 region_0212 region_0212
-#> 3  <NA> region 0213 region_0213 region_0213
-#> 4  <NA> region 0214 region_0214 region_0214
-#> 5  <NA> region 0215 region_0215 region_0215
-#> 6  <NA> region 0216 region_0216 region_0216
-#> 7  <NA> region 0217 region_0217 region_0217
-#> 8  <NA> region 0218 region_0218 region_0218
-#> 9  <NA> region 0219 region_0219 region_0219
-#> 10 <NA> region 0220 region_0220 region_0220
+#>    hemi region       label     display
+#> 1  <NA>   0211 region_0211 Region 0211
+#> 2  <NA>   0212 region_0212 Region 0212
+#> 3  <NA>   0213 region_0213 Region 0213
+#> 4  <NA>   0214 region_0214 Region 0214
+#> 5  <NA>   0215 region_0215 Region 0215
+#> 6  <NA>   0216 region_0216 Region 0216
+#> 7  <NA>   0217 region_0217 Region 0217
+#> 8  <NA>   0218 region_0218 Region 0218
+#> 9  <NA>   0219 region_0219 Region 0219
+#> 10 <NA>   0220 region_0220 Region 0220
 #> ... with 26 more rows
 if (FALSE) plot(brainnetome_sub()) # \dontrun{}
 ```

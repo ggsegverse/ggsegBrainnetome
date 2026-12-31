@@ -51,7 +51,7 @@ brainnetome()
 #> 5  left    a6m    lh_A6m_L     A6m
 #> 6  left    a9m    lh_A9m_L     A9m
 #> 7  left   a10m   lh_A10m_L    A10m
-#> 8  left a9 46d lh_A9-46d_L  A9-46d
+#> 8  left a9 46d lh_A9-46d_L  A9 46d
 #> 9  left    ifj    lh_IFJ_L     IFJ
 #> 10 left    a46    lh_A46_L     A46
 #> ... with 200 more rows

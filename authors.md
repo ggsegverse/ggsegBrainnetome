@@ -12,13 +12,13 @@ Source:
 [`DESCRIPTION`](https://github.com/ggsegverse/ggsegBrainnetome/blob/main/DESCRIPTION)
 
 Mowinckel A (2026). *ggsegBrainnetome: Brainnetome Atlas for the
-'ggsegverse' Ecosystem*. R package version 3.0.1,
+'ggsegverse' Ecosystem*. R package version 3.0.2,
 <https://ggsegverse.github.io/ggsegBrainnetome/>.
 
     @Manual{,
       title = {ggsegBrainnetome: Brainnetome Atlas for the 'ggsegverse' Ecosystem},
       author = {Athanasia Mo Mowinckel},
       year = {2026},
-      note = {R package version 3.0.1},
+      note = {R package version 3.0.2},
       url = {https://ggsegverse.github.io/ggsegBrainnetome/},
     }

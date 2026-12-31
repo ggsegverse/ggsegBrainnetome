@@ -8,7 +8,7 @@
   "codeRepository": "https://github.com/ggsegverse/ggsegBrainnetome",
   "issueTracker": "https://github.com/ggsegverse/ggsegBrainnetome/issues",
   "license": "https://spdx.org/licenses/MIT",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "programmingLanguage": {
     "@type": "ComputerLanguage",
     "name": "R",
@@ -144,7 +144,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "5442.8KB",
+  "fileSize": "4461.805KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegBrainnetome/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegBrainnetome/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegBrainnetome/actions/workflows/R-CMD-check.yaml"
